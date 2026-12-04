@@ -1,4 +1,4 @@
- :root{
+:root{
 --cor-primaria: #183c63;
     --cor-secundaria: #3782d2;
     --cor-fundo: #ffffff;
@@ -67,6 +67,13 @@
         }
         article{
             display: flex;
+            box-shadow: ; 2xp 2xp qopx rgba(0, 0, 0, 0.3);
+            margin: 16px;
+            flex: 1 1 25%;
+            flex-direction: column;
+            align-items: center;zx
+            text-align: center;
+            justify-content: center;
         }
 
         img {
@@ -76,4 +83,13 @@
 
         .artigo-autor {
             font-weight: bold;
+        }
+
+        .btn-tema-escuro {
+            position: fixed;
+            right: 16px;
+            font-size: 32px;
+            padding: 12px;
+            background-color: var(--cor-primaria);
+            border-radius: 50%;
         }
