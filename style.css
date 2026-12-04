@@ -1,32 +1,32 @@
 :root{
---cor-primaria: #183c63;
-    --cor-secundaria: #3782d2;
-    --cor-fundo: #ffffff;
+    --cor-primaria: #000000;
+    --cor-segundaria: #000000;
+    --cor-fundo: #977b7b;
     --cor-texto: #151428;
-    --cor-constraste: #f3eef7;
-    --cor-botao: #f9f9f9;
+    --cor-contraste: #ffffff;
+    --cor-botao: #000000;
 
-    --fonte-texto: 'Segoe UI', sans-serif;
-}
-
+    --fonte-texto: "Segoe UI", sans-serif;
+} 
+ 
 *{
-    transition: background-color 0.8s ease;
+    transition: background-color 0,8s ease;
 }
 
-.tema-escuro{
-    --cor-primaria: #183c63;
-    --cor-secundaria: #3782d2;
+.tema-escuro {
+     --cor-primaria: #183c63;
+    --cor-segundaria: #3782d2;
     --cor-fundo: #ffffff;
     --cor-texto: #151428;
-    --cor-constraste: #f3eef7;
+    --cor-contraste: #f3eef7;
     --cor-botao: #f9f9f9;
+}
+
+.tema-escuro {
+    color: var(--color-texto)
 }
 
 .tema-escuro p {
-    color: var(--cor-texto);
-}
-
-.tema-escuro header p {
     color: var(--cor-contraste);
     font-weight: 600;
 }
@@ -42,33 +42,45 @@
 }
 
 .tema-escuro article {
-    background-color: #f7eeee0c;
+    background-color: #151428;
+}
+.tema-escuro h2{
+    color:var(--cor-primaria);
+}
+.tema-escuro .artigo-autor {
+    color:var(--cor-secundaria);
 }
 
-.tema-escuro h2 {
-    color: var(--cor)
+.tema-escuro .btn-tema-escuro{
+    background-color: var(--cor-secundaria);
+}
+body{
+    max-width: 100vw;
+    font-family: var(--fonte-texto);
 }
 
-  header {
-            background-color: #8dacce;
-            color: #FFFFFF;
+header {
+            background-color: var(--cor-primaria);
+            color:var(--cor-contraste);
             text-align: center;
-            max-width: 800px;
             margin: 0 auto;
             padding: 16px;
         }
 
         main {
-            background-color: #593f96;
-            color: #183C63;
-            max-width: 800px;
+            background-color:var(--cor-fundo);
+            color: var(--cor-primaria);
             margin: 0 auto;
             padding: 16px;
+            display: flex;
+            flex-wrap: wrap;
         }
         article{
             display: flex;
-            box-shadow:2xp 2xp qopx rgba(0, 0, 0, 0.3);
+            box-shadow: 2xp 2xp 10px rgba(0, 0, 0, 0.3);
             margin: 16px;
+            gap: 16px;
+            padding: 16px;
             flex: 1 1 25%;
             flex-direction: column;
             align-items: center;
@@ -87,6 +99,7 @@
 
         .btn-tema-escuro {
             position: fixed;
+            bottom: 16px;
             right: 16px;
             font-size: 32px;
             padding: 12px;
